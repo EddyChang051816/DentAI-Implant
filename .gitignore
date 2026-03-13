@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model weights (too large for git)
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Data & outputs
+*.npy
+*.npz
+debug_patches/
+debug_masks/
+reports/
+notes/
+impl_*_steps/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
